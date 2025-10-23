@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Smart Recipe Generator
 
 🌐 **Live Demo:** [https://project-5-nv47orp0f-dakshctu11-gmailcoms-projects.vercel.app/](https://project-5-nv47orp0f-dakshctu11-gmailcoms-projects.vercel.app/)
