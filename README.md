@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Recipe Generator
 
 🌐 **Live Demo:** [https://project-5-nv47orp0f-dakshctu11-gmailcoms-projects.vercel.app/](https://project-5-nv47orp0f-dakshctu11-gmailcoms-projects.vercel.app/)
@@ -111,3 +112,6 @@ npm run lint
 ---
 
 ## Project Structure
+=======
+# newsmr
+>>>>>>> 9e33af464e4d5fd3b6a8c73fc07d8c93dc48576d
